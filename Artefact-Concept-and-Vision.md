@@ -6,7 +6,7 @@ Product idea 1
 
  
 
-Energy Drink (Name to be decided ) 
+Energy Drink (Blue cow) 
 
 Name: 
 
