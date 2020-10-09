@@ -16,7 +16,7 @@ Website: Design with the product in mind, have the game be playable on the websi
 ***
 
 
-Product Idea 2 - Keyboards. 
+Product Idea 2 - Keyboards
 
 Keyboard Warriors (Another game promoting keyboards as the product) 
 
