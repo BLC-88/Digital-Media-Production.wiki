@@ -4,4 +4,4 @@ What to do....
 
 idk what this is. it's like some word document.
 
-help me pls.
+help me pls. GOD
