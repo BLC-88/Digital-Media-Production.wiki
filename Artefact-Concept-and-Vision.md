@@ -12,7 +12,7 @@ Name:
 
  
 
-Mechanics of the game, the player goes through a speed runner type game or platform style and they obtain drinks that are the energy drinks being promoted. The drinks have different flavors and colours in which they give the player bonuses through the game such as: 2x speed, jumping height, etc..  
+Mechanics of the game, the player goes through a speed runner type game or platform style and they obtain drinks that are the energy drinks being promoted. The drinks have different flavours and colours in which they give the player bonuses through the game such as: 2x speed, jumping height, etc..  
 
 Themes will be consistent through the game with the product and will follow through to the website.  
 
@@ -25,3 +25,7 @@ Website: Design with the product in mind, have the game be playable on the websi
 Keyboards. 
 
 Keyboard Warriors (Another game promoting keyboards as the product) 
+
+
+
+
