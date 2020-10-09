@@ -1,14 +1,13 @@
 Game based around the product and as people progress in the game, they learn more about the product  
-
 Game promoting the use of Keyboards 
 
 Product idea 1 
 
  
 
-Energy Drink (Blue cow) 
+Energy Drink 
 
-Name: 
+Name: Blue Cow
 
  
 
