@@ -26,11 +26,17 @@ Mechanics of the game,
 
 ***
 
-# Interaction Modes:
+## Interaction Modes:
 
-Manipulation & Navigation: The character will move throughout the platform levels, being able to pick up versions of the product to unlock boosts/new powers.
+Manipulation & Navigation: The character will move throughout the platform levels, being able to pick up versions of the product to unlock boosts/new powers. Will require the user to have a keyboard and mouse. 
 
-Exploring/Browsing: The game will be embedded on a website, detailing information about the product.
+Exploring/Browsing: The game will be embedded on a website, detailing information about the product. The user will need Internet access.
 
 Conversing: There will be written dialogue between the player and the farmer NPC.
+
+## Interaction Paradigms:
+
+
+
+## Interaction Metaphors:
 
