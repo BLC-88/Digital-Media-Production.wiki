@@ -2,13 +2,13 @@
 https://drive.google.com/drive/folders/14Gvcgcq-HloJp6-nF5JdDJFv9Z5VBwrj?usp=sharing
 
 ![Homepage - zoomed out](https://user-images.githubusercontent.com/72604646/100436495-59d10e80-3097-11eb-8ea4-2bdc5ee21cfd.png)
-Website Home Page: Georgia Gibson
+[Website Home Page: Georgia Gibson]
 
 ![Game Page - Zoomed out](https://user-images.githubusercontent.com/72604646/100436493-589fe180-3097-11eb-96cf-207c45c9c384.png)
-Website Game Page: Georgia Gibson
+[Website Game Page: Georgia Gibson]
 
 ![Purchase Page ](https://user-images.githubusercontent.com/72604646/100436498-59d10e80-3097-11eb-8e9d-841dbc9d0d38.png)
-Website Purchase Page: Georgia Gibson
+[Website Purchase Page: Georgia Gibson]
 
 
 ***
@@ -27,6 +27,6 @@ https://marvelapp.com/prototype/5gj5ch4
 ![Screenshot 2020-11-20 125756](https://user-images.githubusercontent.com/72603083/99802814-43273680-2b30-11eb-856a-c8f2d99d61aa.png)
 [Gameplay]
 ![Screenshot 2020-11-20 125902](https://user-images.githubusercontent.com/72603083/99802825-48848100-2b30-11eb-9cc6-14d714ac4769.png)
-[Bull Attack!]
+[Bull Attack!: Brendan Cheung]
 ![Screenshot 2020-11-20 125836](https://user-images.githubusercontent.com/72603083/99802831-4a4e4480-2b30-11eb-85c0-9c79b1d21ce1.png)
-[Inventory]
+[Inventory: Brendan Cheung]
