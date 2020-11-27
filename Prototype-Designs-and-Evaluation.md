@@ -1,6 +1,15 @@
 ## Website Design
 https://drive.google.com/drive/folders/14Gvcgcq-HloJp6-nF5JdDJFv9Z5VBwrj?usp=sharing
 
+![Homepage - zoomed out](https://user-images.githubusercontent.com/72604646/100436495-59d10e80-3097-11eb-8ea4-2bdc5ee21cfd.png)
+Website Home Page: Georgia Gibson
+
+![Game Page - Zoomed out](https://user-images.githubusercontent.com/72604646/100436493-589fe180-3097-11eb-96cf-207c45c9c384.png)
+Website Game Page: Georgia Gibson
+
+![Purchase Page ](https://user-images.githubusercontent.com/72604646/100436498-59d10e80-3097-11eb-8e9d-841dbc9d0d38.png)
+Website Purchase Page: Georgia Gibson
+
 
 ***
 ## Low Fidelity Prototype
