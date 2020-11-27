@@ -35,7 +35,13 @@ Themes will be consistent through the game with the product and will follow thro
 
 ## Interaction Paradigms
 
+**Graphical User Interface:** The user will interact with various menus such as the main menu when the game artefact is loaded and the pause menu.
+
+**Multimedia:** Users will be able to click on links on an image or text of the energy drink product, taking them to the product page. There will also be various different sounds, graphics and text involved.
 
 
 ## Interaction Metaphors
 
+**Cart:** Any energy drink that the customer is interested in purchasing, can be added to their Shopping Cart.
+
+**Card:** When the user picks up an energy drink in the game, a card UI system will pop-up detailing information about the product.
