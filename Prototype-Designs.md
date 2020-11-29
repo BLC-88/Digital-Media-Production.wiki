@@ -56,5 +56,5 @@ https://marvelapp.com/prototype/5gj5ch4
 ![Screenshot 2020-11-20 125836](https://user-images.githubusercontent.com/72603083/99802831-4a4e4480-2b30-11eb-85c0-9c79b1d21ce1.png)
 [Inventory: Brendan Cheung]
 
-![](https://www.part.lt/perziura/510777e15a2be053ffcf83fd2de267c7443.png)
+![](file:///C:/Users/ugniu/OneDrive/Desktop/Pause%20Menu.png)
 [PauseMenu: Ugnius Aleksandrovas]
