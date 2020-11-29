@@ -1,0 +1,1 @@
+![](https://www.part.lt/perziura/510777e15a2be053ffcf83fd2de267c7443.png)
