@@ -16,7 +16,7 @@ https://drive.google.com/file/d/1B5n3pr8rIQmkSdzmnijsphF3CoMm0F4W/view
 
 [Connor]
 
-## Logo
+## Logo (High-res version)
 
 ![Blue Cow Logo](https://i.imgur.com/a6jUvUU.png)
 
