@@ -54,7 +54,7 @@ https://marvelapp.com/prototype/5gj5ch4
 
 ![Screenshot 2020-11-20 124828](https://user-images.githubusercontent.com/72603083/99801993-d3647c00-2b2e-11eb-9db2-83c6e6a699e3.png)
 
-[Main menu: Georgia Gibson]
+[Main Menu: Georgia Gibson]
 
 ![Screenshot 2020-11-20 125756](https://user-images.githubusercontent.com/72603083/99802814-43273680-2b30-11eb-856a-c8f2d99d61aa.png)
 
@@ -68,6 +68,6 @@ https://marvelapp.com/prototype/5gj5ch4
 
 [Inventory: Brendan Cheung]
 
-![](![Pause Menu](https://user-images.githubusercontent.com/72603010/100549912-02d16200-326e-11eb-8406-3fdfbdcab952.png))
+![Pause Menu](https://user-images.githubusercontent.com/72603010/100549912-02d16200-326e-11eb-8406-3fdfbdcab952.png)
 
 [Pause Menu: Ugnius Aleksandrovas]
