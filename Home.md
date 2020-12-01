@@ -1,7 +1,8 @@
 ### Welcome to the Digital Media Production GitHub Wiki!
 
 Breakdown of the wiki pages:
-1. Artefact Requirements
-2. Project plan
-3. Prototype designs and evaluation
-4. Teamworking and minutes
+1. Artefact concept and vision
+2. Artefact Requirements
+3. Project plan
+4. Prototype designs and evaluation
+5. Teamworking and minutes
