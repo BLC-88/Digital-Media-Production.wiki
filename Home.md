@@ -1,2 +1,7 @@
-help me pls. GOD
-![doggo](https://cdn.pixabay.com/photo/2015/06/08/15/02/pug-801826_960_720.jpg)
+### Welcome to the Digital Media Production GitHub Wiki!
+
+Breakdown of the wiki pages:
+1. Artefact Requirements
+2. Project plan
+3. Prototype designs and evaluation
+4. Teamworking and minutes
