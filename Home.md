@@ -4,5 +4,5 @@ Breakdown of the wiki pages:
 1. Artefact concept and vision
 2. Artefact Requirements
 3. Project plan
-4. Prototype designs and evaluation
+4. Prototype designs
 5. Teamworking and minutes
