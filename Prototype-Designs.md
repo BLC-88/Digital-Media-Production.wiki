@@ -1,26 +1,26 @@
-Energy Drink designs
+## Energy Drink designs
 
 ![Final Drink vairant](https://user-images.githubusercontent.com/72604646/100484532-bb739600-30f4-11eb-8dc2-bea407618edd.png)
 
-1st drink design: Georgia Gibson
+[1st drink design: Georgia Gibson]
 
 
 ![Variant 2](https://user-images.githubusercontent.com/72604646/100484536-be6e8680-30f4-11eb-9e15-6066f7bc06d3.png)
 
-2nd Drink Design: Georgia Gibson
+[2nd Drink Design: Georgia Gibson]
 
 
 ## Storyboard
 
 https://drive.google.com/file/d/1B5n3pr8rIQmkSdzmnijsphF3CoMm0F4W/view
 
-[Connor]
+[Storyboard: Connor]
 
 ## Logo (High-res version)
 
 ![Blue Cow Logo](https://i.imgur.com/a6jUvUU.png)
 
-[Connor]
+[Logo: Connor]
 
 
 ## Website Design
@@ -48,13 +48,13 @@ https://drive.google.com/drive/folders/19_Jj_CncfQSpFlHg_xXtD5YdTQxbZgzo?usp=sha
 https://marvelapp.com/prototype/5gj5ch4
 
 ![Screenshot 2020-11-20 124828](https://user-images.githubusercontent.com/72603083/99801993-d3647c00-2b2e-11eb-9db2-83c6e6a699e3.png)
-[Main menu] Georgia Gibson
+[Main menu: Georgia Gibson]
 ![Screenshot 2020-11-20 125756](https://user-images.githubusercontent.com/72603083/99802814-43273680-2b30-11eb-856a-c8f2d99d61aa.png)
-[Gameplay] Georgia Gibson
+[Gameplay: Georgia Gibson]
 ![Screenshot 2020-11-20 125902](https://user-images.githubusercontent.com/72603083/99802825-48848100-2b30-11eb-9cc6-14d714ac4769.png)
 [Bull Attack!: Brendan Cheung]
 ![Screenshot 2020-11-20 125836](https://user-images.githubusercontent.com/72603083/99802831-4a4e4480-2b30-11eb-85c0-9c79b1d21ce1.png)
 [Inventory: Brendan Cheung]
 
 ![](![Pause Menu](https://user-images.githubusercontent.com/72603010/100549912-02d16200-326e-11eb-8406-3fdfbdcab952.png))
-[PauseMenu: Ugnius Aleksandrovas]
+[Pause Menu: Ugnius Aleksandrovas]
