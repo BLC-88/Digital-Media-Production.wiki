@@ -20,7 +20,7 @@ Themes will be consistent through the game with the product and will follow thro
 
 **Name** - Keyboard Warriors 
 
-**Mechanics** - To be determined.
+**Mechanics** - A type racing game to see who can type faster. Complete sentences the quickest to win the race.
 
 
 ***
