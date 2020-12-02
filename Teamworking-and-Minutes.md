@@ -1,6 +1,6 @@
 ## Meetings Schedule: Every Friday morning (10:00 - 12:00)
 
-_note: We started on week 2, as the first week was the introduction to the module_
+_note: We started on week 2, as the first week was the introduction to the module and selecting our groups_
 
 
 ### Week Breakdown:
@@ -54,3 +54,6 @@ _note: We started on week 2, as the first week was the introduction to the modul
 11. Finalise any missing work
     * Complete this Github wiki
     * Finish off individual report
+
+
+_Teamworking and Minutes by Brendan Cheung_
