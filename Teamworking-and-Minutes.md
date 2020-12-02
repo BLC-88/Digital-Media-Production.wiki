@@ -58,4 +58,4 @@ _note: We started on week 2, as the first week was the introduction to the modul
 
 ***
 
-_Teamworking and Minutes by Brendan Cheung_
+_[Teamworking and Minutes by Brendan Cheung]_
