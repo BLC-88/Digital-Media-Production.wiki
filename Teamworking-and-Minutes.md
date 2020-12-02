@@ -29,7 +29,7 @@ _note: We started on week 2, as the first week was the introduction to the modul
 
 6. Begin working on designs
     * Create storyboard
-    * Create simple sprites of product (can)
+    * Create simple sprites of product
     * Create logo
 
 7. Skills week
