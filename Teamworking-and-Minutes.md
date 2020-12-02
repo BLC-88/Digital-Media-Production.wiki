@@ -2,11 +2,17 @@ Meetings Schedule:
 
 Every Friday morning (10:00 - 12:00)
 
-1. Discuss artefact concept
+2. Discuss artefact concept
     * Come up with at least 2 different ideas (in case one fails)
     * What will the mechanics be?
 
-2. Create a list of artefact requirements
+3. Project Management
+    * Setup Trello and create the project plan
+
+4. Solidify artefact idea
+    * Only one idea must be chosen
+
+5. Create a list of artefact requirements
     * Use MoSCoW
     * Breakdown into 8 subsections:
         * User Function
@@ -18,24 +24,30 @@ Every Friday morning (10:00 - 12:00)
         * Design
         * Quality
 
-3. Setup Trello and create the project plan
-
-4. Begin working on designs
+6. Begin working on designs
     * Create storyboard
     * Create simple sprites of product (can)
     * Create logo
 
-5. Start work on the low-fidelity prototype
+7. Skills week
+    * Continue working on the storyboard
+    * Continue working on the sprites
+    * Finalise logo design
+
+8. Start work on the low-fidelity prototype
     * Simple layouts of the game
     * Continue work on designs
 
-6. More focus on designs
-    * Continue with low fidelity prototype
-    * Continue with designs
-
-7. Production of the high-fidelity prototype
+9. Production of the high-fidelity prototype
     * Use Marvelapp
     * Create simple sprites
     * Add some functionality
     * Begin Production on the website
 
+10. Finish off high-fidelity prototype
+    * Add any missing screens to the game
+    * Start working on individual report
+
+11. Finalise any missing work
+    * Complete this Github wiki
+    * Finish off individual report
