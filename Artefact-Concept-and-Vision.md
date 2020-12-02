@@ -8,9 +8,9 @@ Game must be based around the product and as people progress in the game, they l
 
 **Mechanics** - The player goes through a speed runner type game or platform style and they obtain drinks that are the energy drinks being promoted. The drinks have different flavours and colours in which they give the player bonuses through the game such as: 2x speed, jumping height, etc..  
 
-Themes will be consistent through the game with the product and will follow through to the website.  
+**Themes** - Bright vibrant colours to represent Energy! Emphasis on the blue?  
 
-**Website** - Design with the product in mind, have the game be playable on the website and have more info about the drink being promoted displayed on the website. 
+**Website** - Design with the product logo on display and using the same bright vibrant colours. The game could be playable on the website and have more info about the drink being promoted displayed on the website. 
 
 
 ***
@@ -22,6 +22,9 @@ Themes will be consistent through the game with the product and will follow thro
 
 **Mechanics** - A type racing game to see who can type faster. Complete sentences the quickest to win the race.
 
+**Themes** - Bright vibrant colours (RBG effects) / dull grey office keyboards. The player will be able to change the settings to match their preference.
+
+**Website** - The website will be mostly black/dark with some bright glowing RGB effects. Some pages will represent the 'modern' keyboard whilst others will keep the simple 'old school' look.
 
 ***
 
