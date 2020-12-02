@@ -13,8 +13,6 @@ Game must be based around the product and as people progress in the game, they l
 **Website** - Design with the product logo on display and using the same bright vibrant colours. The game could be playable on the website and have more info about the drink being promoted displayed on the website. 
 
 
-***
-
 
 ## Product Idea 2 - Keyboards
 
