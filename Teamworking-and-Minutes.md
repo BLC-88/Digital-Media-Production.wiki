@@ -1,6 +1,9 @@
-Meetings Schedule:
+## Meetings Schedule: Every Friday morning (10:00 - 12:00)
 
-Every Friday morning (10:00 - 12:00)
+_note: We started on week 2, as the first week was the introduction to the module_
+
+
+### Week Breakdown:
 
 2. Discuss artefact concept
     * Come up with at least 2 different ideas (in case one fails)
