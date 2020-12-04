@@ -12,4 +12,4 @@ https://drive.google.com/file/d/1qYLYZ5jm09r2NdoSi6QW_LelLLUHqGIA/view?usp=shari
 
 ***
 
-_[Teamworking and Minutes by Brendan Cheung]_
+[Teamworking and Minutes by Brendan Cheung]
