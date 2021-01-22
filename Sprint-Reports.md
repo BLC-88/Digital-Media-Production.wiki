@@ -12,8 +12,6 @@
 
 * Website
 
-* The user should interact with NPCs (dialogue).
-
 
 
  **Sprint Review - Report on what has been done and how:** 
