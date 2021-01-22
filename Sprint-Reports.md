@@ -1,5 +1,3 @@
-**# Sprint Reports**
-
 ## Sprint Number: 1
 
 **Dates:** 22/01/21 – 29/01/21
