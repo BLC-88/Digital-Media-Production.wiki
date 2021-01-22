@@ -10,9 +10,9 @@
 
 * The user will be able to pause & quit the game.
 
-* Website 
+* Website - Develop home page.
 
-* The user should interact with NPCs
+* The user should interact with NPCs (dialogue).
 
 
 
