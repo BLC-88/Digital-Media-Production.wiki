@@ -6,11 +6,13 @@
 
 **Tasks set for the Sprint (Sprint Backlog):**
 
-•	The user will be able to control the movement of the player (left, right, jump)
+* The user will be able to control the movement of the player (left, right, jump)
 
-•	The user will be able to pause & quit the game.
+* The user will be able to pause & quit the game.
 
-•	Development of the website home page.
+* Development of the website home page.
+
+* Development of Player Sprites and any NPC Sprites.
 
 
 
