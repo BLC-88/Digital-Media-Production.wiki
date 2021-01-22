@@ -2,7 +2,7 @@
 
 ## Week 1
 
-## Sprint number: 1
+**Sprint number:** 1
 **Dates:** 22/01/21 – 29/01/21
 
 **Scrum Master:** Connor Spaulding
