@@ -12,6 +12,8 @@
 
 * Website
 
+Notes: Website development is focusing on the Home page.
+
 
 
  **Sprint Review - Report on what has been done and how:** 
