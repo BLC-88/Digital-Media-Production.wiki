@@ -16,9 +16,10 @@
 
  **Sprint Review - Report on what has been done and how:** 
 
-The sprint review was held on <date> and attended by <names>. 
+The sprint review was held on 29/01/2021 and attended by Connor, Brendan, Georgia & Ugnius. 
 
 Before approving or rejecting the Sprint backlog items as noted above, key outputs and decisions from the review were:
+* 
 
 
 ## Sprint 2
