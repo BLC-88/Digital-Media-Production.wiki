@@ -30,6 +30,29 @@ Before approving or rejecting the Sprint backlog items as noted above, key outpu
 
 ## Sprint 2
 
+**Dates:** 29/01/21 – 5/02/21
+
+**Scrum Master:** Georgia Gibson
+
+**Tasks set for the Sprint (Sprint Backlog):**
+
+* Website(Updating home page and setting up about us page
+
+* 
+
+* 
+ **Sprint Review - Report on what has been done and how:** 
+
+The sprint review was held on 05/02/2021 and attended by. 
+
+Before approving or rejecting the Sprint backlog items as noted above, key outputs and decisions from the review were:
+
+*  
+
+* 
+
+* 
+
 ## Sprint 3
 
 ## Sprint 4
