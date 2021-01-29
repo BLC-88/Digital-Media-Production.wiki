@@ -36,7 +36,7 @@ Before approving or rejecting the Sprint backlog items as noted above, key outpu
 
 **Tasks set for the Sprint (Sprint Backlog):**
 
-* Website(Updating home page and setting up about us page
+* Website(Updating home page and setting up about us page)
 
 * 
 
