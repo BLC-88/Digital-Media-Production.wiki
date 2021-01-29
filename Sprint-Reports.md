@@ -19,7 +19,13 @@
 The sprint review was held on 29/01/2021 and attended by Connor, Brendan, Georgia & Ugnius. 
 
 Before approving or rejecting the Sprint backlog items as noted above, key outputs and decisions from the review were:
-* 
+
+*  The user will be able to control the movement of the player (left, right, jump) has been completed by Brendan.
+
+* The user will be able to pause & quit the game. has been completed by Brendan.
+
+* A homepage has been set up by Georgia, with updates coming throughout the weeks
+
 
 
 ## Sprint 2
