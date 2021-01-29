@@ -41,6 +41,13 @@ Before approving or rejecting the Sprint backlog items as noted above, key outpu
 * Enable players to pick up items 
 
 * Main Menu design(Pausing, Quitting the game)
+
+* The user will be able to pause and quit the game
+
+* The user will able to access their inventory and use items
+
+* The user will be able to interact with obstacles and traps
+
  
  **Sprint Review - Report on what has been done and how:** 
 
