@@ -30,7 +30,7 @@ Before approving or rejecting the Sprint backlog items as noted above, key outpu
 
 ## Sprint 2
 
-**Dates:** 29/01/21 – 5/02/21
+**Dates:** 29/01/21 – 12/02/21
 
 **Scrum Master:** Georgia Gibson
 
@@ -38,12 +38,13 @@ Before approving or rejecting the Sprint backlog items as noted above, key outpu
 
 * Website(Updating home page and setting up about us page)
 
-* 
+* Enable players to pick up items 
 
-* 
+* Main Menu design(Pausing, Quitting the game)
+ 
  **Sprint Review - Report on what has been done and how:** 
 
-The sprint review was held on 05/02/2021 and attended by. 
+The sprint review was held on 12/02/2021 and attended by. 
 
 Before approving or rejecting the Sprint backlog items as noted above, key outputs and decisions from the review were:
 
