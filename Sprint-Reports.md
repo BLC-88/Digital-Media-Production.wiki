@@ -51,15 +51,23 @@ Before approving or rejecting the Sprint backlog items as noted above, key outpu
  
  **Sprint Review - Report on what has been done and how:** 
 
-The sprint review was held on 12/02/2021 and attended by. 
+The sprint review was held on 12/02/2021 and attended by Georgia and Brendan. 
 
 Before approving or rejecting the Sprint backlog items as noted above, key outputs and decisions from the review were:
 
-*  
+* Website setting up about us page) has been completed and extra pages on the website have also been completed by, Georgia.
 
-* 
+* Enable players to pick up items has been completed by, Brendan
 
-* 
+* Main Menu design is still under development by, Ugnius
+
+* The user will able to access their inventory and use items completed by, Brendan
+
+* The user will be able to interact with obstacles and traps completed by Brendan
+
+* The user will be able to take damage and regain health (Health bar will be updated) completed by, Brendan
+
+* Website Homepage is still being updated for final finishing by, Georgia 
 
 ## Sprint 3
 
