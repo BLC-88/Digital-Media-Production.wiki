@@ -82,7 +82,7 @@ Before approving or rejecting the Sprint backlog items as noted above, key outpu
 
 **Tasks set for the Sprint (Sprint Backlog):**
 
-* Website (Fix minor issues with images and making them adjust with screen size [Responsive] & centre everything)
+* Website (Fix minor issues with images and making them adjust with screen size [Responsive] & center everything)
 
 * Website - Add the ability to play the (beta) game using Unity Web
 
