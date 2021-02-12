@@ -28,6 +28,7 @@ Before approving or rejecting the Sprint backlog items as noted above, key outpu
 
 
 
+
 ## Sprint 2
 
 **Dates:** 29/01/21 – 12/02/21
@@ -69,7 +70,54 @@ Before approving or rejecting the Sprint backlog items as noted above, key outpu
 
 * Website Homepage is still being updated for final finishing by, Georgia 
 
+
+
+
+
 ## Sprint 3
+
+**Dates:** 12/02/21 – 26/02/21
+
+**Scrum Master:** Brendan Cheung
+
+**Tasks set for the Sprint (Sprint Backlog):**
+
+* Website (Fix minor issues with images and making them adjust with screen size)
+
+* Website - Add the ability to play the (beta) game using Unity Web
+
+* Create the starting of each level (Farmer dialogue and possible a cut scene)
+
+* When hovering over the items, the player can read a quick description
+
+* Design a few more levels and implement into the game
+
+* Add and end to each level (Player must reach a certain point before timer runs out)
+
+ 
+ **Sprint Review - Report on what has been done and how:** 
+
+The sprint review was held on 12/02/2021 and attended by ...
+
+Before approving or rejecting the Sprint backlog items as noted above, key outputs and decisions from the review were:
+
+* 
+
+* 
+
+* 
+
+* 
+
+* 
+
+* 
+
+* 
+
+
+
+
 
 ## Sprint 4
 
