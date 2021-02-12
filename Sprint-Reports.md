@@ -55,7 +55,7 @@ The sprint review was held on 12/02/2021 and attended by Georgia and Brendan.
 
 Before approving or rejecting the Sprint backlog items as noted above, key outputs and decisions from the review were:
 
-* Website setting up about us page) has been completed and extra pages on the website have also been completed by, Georgia.
+* Website setting up about us page has been completed and extra pages on the website such as the buy drinks page and shopping cart page have also been completed by, Georgia.
 
 * Enable players to pick up items has been completed by, Brendan
 
