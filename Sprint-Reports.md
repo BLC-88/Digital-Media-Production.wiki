@@ -121,7 +121,44 @@ Before approving or rejecting the Sprint backlog items as noted above, key outpu
 
 ## Sprint 4
 
+**Dates:** 12/02/21 – 26/02/21
 
+**Scrum Master:** Ugnius alekjaksdjaksd
+
+**Tasks set for the Sprint (Sprint Backlog):**
+
+* asd
+
+* asd
+
+* asd
+
+* asd
+
+* asd
+
+* asd
+
+ 
+ **Sprint Review - Report on what has been done and how:** 
+
+The sprint review was held on 12/02/2021 and attended by ...
+
+Before approving or rejecting the Sprint backlog items as noted above, key outputs and decisions from the review were:
+
+* 
+
+* 
+
+* 
+
+* 
+
+* 
+
+* 
+
+* 
 
 
 
