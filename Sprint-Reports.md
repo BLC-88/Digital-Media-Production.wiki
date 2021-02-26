@@ -88,8 +88,6 @@ Before approving or rejecting the Sprint backlog items as noted above, key outpu
 
 * Create the starting of each level (Farmer dialogue and possible a cut scene)
 
-* When hovering over the items, the player can read a quick description
-
 * Design a few more levels and implement into the game
 
 * Add and end to each level (Player must reach a certain point before timer runs out)
@@ -101,19 +99,15 @@ The sprint review was held on 12/02/2021 and attended by ...
 
 Before approving or rejecting the Sprint backlog items as noted above, key outputs and decisions from the review were:
 
-* 
+* Website has been centred and is now responsive
 
-* 
+* Website is still yet to have the game added into it
 
-* 
+* Levels have been designed and implemented
 
-* 
+* There is a progress bar to show how far the player is through the level
 
-* 
-
-* 
-
-* 
+* Start of the level has not yet been implemented
 
 
 
@@ -127,7 +121,7 @@ Before approving or rejecting the Sprint backlog items as noted above, key outpu
 
 **Tasks set for the Sprint (Sprint Backlog):**
 
-* asd
+* When hovering over the items, the player can read a quick description
 
 * asd
 
