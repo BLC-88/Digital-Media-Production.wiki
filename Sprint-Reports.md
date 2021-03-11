@@ -117,21 +117,21 @@ Before approving or rejecting the Sprint backlog items as noted above, key outpu
 
 **Dates:** 12/02/21 – 26/02/21
 
-**Scrum Master:** Ugnius alekjaksdjaksd
+**Scrum Master:** Ugnius Aleksandrovas
 
 **Tasks set for the Sprint (Sprint Backlog):**
 
 * When hovering over the items, the player can read a quick description
 
-* asd
+* Fully add sound effects and background music
 
-* asd
+* Design and add more levels
 
-* asd
+* Design and add winning cut scene
 
-* asd
+* colour contrast for the background and nav bar
 
-* asd
+* Implement start of the level
 
  
  **Sprint Review - Report on what has been done and how:** 
