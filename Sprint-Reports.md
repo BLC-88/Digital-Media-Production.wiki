@@ -148,7 +148,6 @@ Before approving or rejecting the Sprint backlog items as noted above, key outpu
 
 * Winning mechanic still needs to be added
 
-* Start of the level implemented
 
 
 
