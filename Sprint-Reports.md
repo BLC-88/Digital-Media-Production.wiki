@@ -146,11 +146,10 @@ Before approving or rejecting the Sprint backlog items as noted above, key outpu
 
 * Items description pop up after item has been picked
 
-* 
+* Winning mechanic still needs to be added
 
-* 
+* Start of the level implemented
 
-* 
 
 
 
