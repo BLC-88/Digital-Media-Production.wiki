@@ -125,8 +125,6 @@ Before approving or rejecting the Sprint backlog items as noted above, key outpu
 
 * Fully add sound effects and background music
 
-* Design and add more levels
-
 * Design and add winning cut scene
 
 * colour contrast for the background and nav bar
@@ -140,13 +138,13 @@ The sprint review was held on 12/02/2021 and attended by ...
 
 Before approving or rejecting the Sprint backlog items as noted above, key outputs and decisions from the review were:
 
-* 
+* Most of the sounds implemented fixing few bugs.
 
-* 
+* Start of the level implemented
 
-* 
+* Colour contrast added for the background and website nav bar
 
-* 
+* Items description pop up after item has been picked
 
 * 
 
