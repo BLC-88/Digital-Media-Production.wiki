@@ -64,7 +64,7 @@ Before approving or rejecting the Sprint backlog items as noted above, key outpu
 
 * The user will able to access their inventory and use items completed by, Brendan
 
-* The user will be able to interact with obstacles and traps completed by Brendan
+* The user will be able to interact with obstacles and traps completed by, Brendan
 
 * The user will be able to take damage and regain health (Health bar will be updated) completed by, Brendan
 
@@ -95,19 +95,17 @@ Before approving or rejecting the Sprint backlog items as noted above, key outpu
  
  **Sprint Review - Report on what has been done and how:** 
 
-The sprint review was held on 12/02/2021 and attended by ...
+The sprint review was held on 26/02/2021 and attended by Brendan, Connor, Georgia & Ugnius.
 
 Before approving or rejecting the Sprint backlog items as noted above, key outputs and decisions from the review were:
 
-* Website has been centred and is now responsive
+* Website has been centred and is now responsive - Georgia (Completed)
 
-* Website is still yet to have the game added into it
+* Website is still yet to have the game added into it - Georgia (Not Completed)
 
-* Levels have been designed and implemented
+* Levels have been designed and implemented - Connor (Completed)
 
-* There is a progress bar to show how far the player is through the level
-
-* Start of the level has not yet been implemented
+* There is a progress bar to show how far the player is through the level - Brendan & Ugnius (Completed)
 
 
 
@@ -115,7 +113,7 @@ Before approving or rejecting the Sprint backlog items as noted above, key outpu
 
 ## Sprint 4
 
-**Dates:** 12/02/21 – 26/02/21
+**Dates:** 26/02/21 – 12/03/21
 
 **Scrum Master:** Ugnius Aleksandrovas
 
@@ -134,7 +132,7 @@ Before approving or rejecting the Sprint backlog items as noted above, key outpu
  
  **Sprint Review - Report on what has been done and how:** 
 
-The sprint review was held on 12/02/2021 and attended by ...
+The sprint review was held on 12/03/2021 and attended by Brendan, Connor, Georgia & Ugnius
 
 Before approving or rejecting the Sprint backlog items as noted above, key outputs and decisions from the review were:
 
