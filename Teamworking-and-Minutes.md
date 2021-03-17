@@ -1,6 +1,6 @@
 Teamwork and minutes tables below:
 
-https://drive.google.com/file/d/1qYLYZ5jm09r2NdoSi6QW_LelLLUHqGIA/view?usp=sharing
+[Teamworking and Minutes.pdf](https://github.com/BLC-88/Digital-Media-Production/files/6158881/Teamworking.and.Minutes.pdf)
 
 ***
 
