@@ -1,4 +1,3 @@
-***
 [Teamworking and Minutes by Brendan Cheung]
 ***
 Teamwork and minutes tables below:
