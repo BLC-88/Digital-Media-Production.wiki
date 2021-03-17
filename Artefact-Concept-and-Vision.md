@@ -32,7 +32,7 @@ Game must be based around the product and as people progress in the game, they l
 
 **Exploring/Browsing** - The game will be embedded on a website, detailing information about the product. The user will need Internet access.
 
-**Conversing** - There will be written dialogue between the player and the farmer NPC.
+**Conversing** - There should be written dialogue between the player and the farmer NPC.
 
 ## Interaction Paradigms
 
