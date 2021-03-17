@@ -9,6 +9,8 @@ Teamwork and minutes tables below:
 ![Screenshot 2020-12-04 114715](https://user-images.githubusercontent.com/72603083/101160365-d5e2cd80-3626-11eb-8458-13bcce8aa22b.png)
 ![Screenshot 2020-12-04 114730](https://user-images.githubusercontent.com/72603083/101160402-ded39f00-3626-11eb-9410-54185deb9e57.png)
 ![Screenshot 2020-12-04 114743](https://user-images.githubusercontent.com/72603083/101160416-e6934380-3626-11eb-891f-b5b4e14db404.png)
+![image](https://user-images.githubusercontent.com/72603083/111520561-22729480-8750-11eb-8485-37016894187b.png)
+
 
 ***
 
