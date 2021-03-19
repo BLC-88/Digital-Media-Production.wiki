@@ -5,5 +5,5 @@ Breakdown of the wiki pages:
 2. Artefact Requirements
 3. Project plan
 4. Prototype designs
-5. Sprints
+5. Sprint reports
 6. Teamworking and minutes
